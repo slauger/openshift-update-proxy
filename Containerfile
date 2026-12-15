@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/python-314:latest@sha256:bbdcc8c4a0223f89fd50b5a4f250b772877c72a6f42a1a1532d4558e5aa18a52 AS builder
+FROM registry.access.redhat.com/ubi9/python-314:latest@sha256:62d8c26d7e48f02ff0d48979c339da10f4828ef557ec33ba7b4640360f5ffa1a AS builder
 
 WORKDIR /build
 
