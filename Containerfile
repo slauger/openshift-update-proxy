@@ -7,7 +7,7 @@ COPY --chown=1001:0 src/ src/
 
 RUN pip wheel --no-cache-dir --wheel-dir /build/wheels .
 
-FROM registry.access.redhat.com/ubi9/python-314-minimal:latest@sha256:e0db3ac9bf991f1c90ccdfaa5df5dc94f2428397c4fa08eeb74dd657975b53d8
+FROM registry.access.redhat.com/ubi9/python-314-minimal:latest@sha256:0b6c3bd5414d92226e39db67046d3719b96b42b92c6be9bf691d068c60e9e77d
 
 LABEL org.opencontainers.image.source="https://github.com/slauger/openshift-update-proxy" \
       org.opencontainers.image.description="Forwarding proxy for OpenShift update resources (Cincinnati API, mirror, release signatures)" \
